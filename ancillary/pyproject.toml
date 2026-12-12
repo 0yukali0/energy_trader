@@ -1,0 +1,7 @@
+[project]
+name = "ancillary"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "flyte>=2.17.0",
+]
